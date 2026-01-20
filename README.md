@@ -1,0 +1,2 @@
+# Segmentasi-Pelanggan-E-Commerce-Menggunakan-Metode-K-Means-Clustering-Berdasarkan-Analisis-RFM
+Project ini bertujuan untuk melakukan segmentasi pelanggan berdasarkan data transaksi e-commerce menggunakan pendekatan Recency, Frequency, Monetary (RFM) dan algoritma K-Means Clustering. Hasil segmentasi diharapkan dapat membantu memahami pola perilaku pelanggan dan mendukung pengambilan keputusan berbasis data.
